@@ -4,7 +4,7 @@ doing the best at this moment puts you in the best place for the next moment.
 
 - 🔭 I’m currently Working on Funzin Co.
 - 🌱 I’m currently learning Computer Vision or Multimodal
-- 💬 My works: [https://www.notion.so/gr0o0vy/_-Han-Seung-Soo-42ad615510e84b8ea0fb03d74e6236fc?pvs=4](https://hanseungsoo13.github.io/)
+- 💬 My works: [Github Homepage](https://hanseungsoo13.github.io/)
 - 📫 How to reach me: hanseungsoo63@gmail.com
 - 😄 Pronouns: Artifical Intelligence, Health, Travel
 - ⚡ Fun fact: I'm a big fan of FC Seoul
