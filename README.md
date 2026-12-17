@@ -2,7 +2,7 @@
 
 doing the best at this moment puts you in the best place for the next moment.
 
-- 🔭 I’m currently Working on Funzin Co.
+- 🔭 I’m currently doing study in Ulsan National Institute of Science and Technology(UNIST).
 - 🌱 I’m currently learning Computer Vision or Multimodal
 - 💬 My works: [Github Homepage](https://hanseungsoo13.github.io/)
 - 📫 How to reach me: hanseungsoo63@gmail.com
